@@ -4,10 +4,7 @@
 * [Event](#event)
 ### What is EnchantGui?
 
-EnchantGui is a plugin that allow you to use money, level and lapis to enchant your item.
-
-Requirement:
-- Vault
+EnchantGui is a plugin that allow players to use money, level and lapis to enchant their item.
 
 Supported Version:
 - [x] 1.8.x
