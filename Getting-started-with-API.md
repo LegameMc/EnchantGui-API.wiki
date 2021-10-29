@@ -1,0 +1,28 @@
+## Introduction
+This API is still in its early stages, please create an issue at [here](https://github.com/LegameMc/EnchantGui-Wiki/issues) if you have any suggestions or find any problems.
+
+## Getting API instance
+
+```java
+import com.gmail.legamemc.enchantgui.api.EnchantGuiAPI;
+import org.bukkit.plugin.PluginManager;
+import org.bukkit.plugin.java.JavaPlugin;
+
+public class MyPlugin extends JavaPlugin {
+    private EnchantGuiAPI enchantGuiAPI;
+    
+    @Override
+    public void onEnable() {
+
+        PluginManager pluginManager = getServer().getPluginManager();
+        if(pluginManager.isPluginEnabled("EnchantGui")){
+            enchantGuiAPI = (EnchantGuiAPI) pluginManager.getPlugin("EnchantGui");
+        }
+
+    }
+
+}
+```
+
+## plugin.yml
+Don't forget to add `EnchantGui` into your `softdepend` or `depend` in your plugin.yml!
