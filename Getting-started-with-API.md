@@ -26,3 +26,14 @@ public class MyPlugin extends JavaPlugin {
 
 ## plugin.yml
 Don't forget to add `EnchantGui` into your `softdepend` or `depend` in your plugin.yml!
+
+Example
+```yml
+name: MyPlugin
+main: com.gmail.legamemc.myplugin.MyPlugin
+version: 1.0.0
+author: Legamemc
+# depend or softdepend, it depends on what you want
+softdepend:
+  - EnchantGui
+```
