@@ -1,4 +1,6 @@
-If you are using an economy plugin and it doesn't hook into Vault. Don't worry, I have provided another way to let the plugin uses your economy plugin.
+If you are using an economy plugin and it doesn't hook into Vault. Don't worry, there's another way to let the plugin uses your economy plugin.
+
+## Tutorial
 
 First, create a class. I will use `ExampleEconomy` for this tutorial, you can use any name you like. After that, implement `IEconomy` in the class you have just created.
 
