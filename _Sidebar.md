@@ -7,6 +7,6 @@
 
 
 ## API Usage
-* Getting started
-* [Event](#event)
-* Hook your economy plugin
+* [Getting started](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Getting-started-with-API)
+* [Event](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Event)
+* [Make EnchantGui use your economy plugin](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Make-EnchantGui-use-your-economy-plugin)
