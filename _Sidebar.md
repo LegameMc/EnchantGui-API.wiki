@@ -1,8 +1,8 @@
 ## HOME
 
-*  [What is multiply](#what-is-multiple)
-*  [How to import other plugin's enchantments](#how-to-import-other-plugins-enchantments)
-*  [Commands/Permissions](#commandspermissions)
+*  [What is multiply](https://github.com/LegameMc/EnchantGui-Wiki/wiki#what-is-multiply)
+*  [How to import other plugin's enchantments](https://github.com/LegameMc/EnchantGui-Wiki/wiki#how-to-import-other-plugins-enchantments)
+*  [Commands/Permissions](https://github.com/LegameMc/EnchantGui-Wiki/wiki#commandspermissions)
 
 
 
