@@ -1,6 +1,30 @@
 ## Introduction
 This API is still in its early stages, please create an issue at [here](https://github.com/LegameMc/EnchantGui-Wiki/issues) if you have any suggestions or find any problems.
 
+## Importing
+You can either jar or mavento import into your project.
+
+For jar download from [here](https://github.com/LegameMc/EnchantGui-API/releases/tag/1.0)
+
+For maven
+
+[![](https://jitpack.io/v/LegameMc/EnchantGui-API.svg)](https://jitpack.io/#LegameMc/EnchantGui-API)
+```xml
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
+
+	<dependency>
+	    <groupId>com.github.LegameMc</groupId>
+	    <artifactId>EnchantGui-API</artifactId>
+	    <version>VERSION</version>
+	</dependency>
+```
+
+
 ## Getting API instance
 
 ```java
