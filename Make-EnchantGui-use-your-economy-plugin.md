@@ -1,4 +1,4 @@
-If you are using an economy plugin and it doesn't hook into Vault. Don't worry, there's another way to let the plugin uses your economy plugin.
+If you wish to use your own economy, here is the tutoral how to let EnchantGui use your custom economy
 
 ## Tutorial
 
