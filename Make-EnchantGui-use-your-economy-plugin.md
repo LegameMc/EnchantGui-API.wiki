@@ -170,7 +170,9 @@ public class MyPlugin extends JavaPlugin {
 Now add the plugin to the server and restart the server.
 
 After restarting, type `/enchantgui info`, if your economy's identity does not show up in the list, you might forgot to register the economy.
-![](https://imgur.com/4aWEIZh)
+
+![](https://imgur.com/4aWEIZh.png)
+
 If it is in the list, you can go to your enchantment's file and start setting up the enchantments' levels.
 
 ## Using custom economy for enchantment's cost
