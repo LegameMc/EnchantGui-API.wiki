@@ -6,7 +6,8 @@
 
 
 
-## API Usage
+## API
+* [JavaDocs](https://legamemc.github.io/EnchantGui-API/)
 * [Getting started](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Getting-started-with-API)
 * [Event](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Event)
 * [Make EnchantGui use your economy plugin](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Make-EnchantGui-use-your-economy-plugin)
