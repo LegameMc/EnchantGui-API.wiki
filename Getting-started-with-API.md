@@ -2,7 +2,7 @@
 This API is still in its early stages, please create an issue at [here](https://github.com/LegameMc/EnchantGui-Wiki/issues) if you have any suggestions or find any problems.
 
 ## Importing
-You can either jar or mavento import into your project.
+You can use either jar or maven to import into your project.
 
 For jar download from [here](https://github.com/LegameMc/EnchantGui-API/releases/tag/1.0)
 
