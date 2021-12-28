@@ -2,6 +2,8 @@
 *  [How to import other plugin's enchantments](#how-to-import-other-plugins-enchantments)
 *  [Commands/Permissions](#commandspermissions)
 * [API](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Getting-started-with-API)
+* [Default config.yml](https://github.com/LegameMc/EnchantGui-API/wiki/Default-config.yml)
+
 ### What is EnchantGui?
 
 EnchantGui is a plugin that allow players to use money, level and lapis to enchant their item.
