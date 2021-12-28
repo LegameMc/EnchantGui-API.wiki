@@ -3,7 +3,7 @@
 *  [What is multiply](https://github.com/LegameMc/EnchantGui-Wiki/wiki#what-is-multiply)
 *  [How to import other plugin's enchantments](https://github.com/LegameMc/EnchantGui-Wiki/wiki#how-to-import-other-plugins-enchantments)
 *  [Commands/Permissions](https://github.com/LegameMc/EnchantGui-Wiki/wiki#commandspermissions)
-
+*  [Default config.yml](https://github.com/LegameMc/EnchantGui-API/wiki/Default-config.yml)
 
 
 ## API
