@@ -1,5 +1,5 @@
 - [Create new level](#create-new-level)
-- [Remove a level](#create-new-level)
+- [Remove a level](#remove-a-level)
 
 ## Create new level
 
