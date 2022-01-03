@@ -4,7 +4,7 @@
 *  [How to import other plugin's enchantments](https://github.com/LegameMc/EnchantGui-Wiki/wiki#how-to-import-other-plugins-enchantments)
 *  [Commands/Permissions](https://github.com/LegameMc/EnchantGui-Wiki/wiki#commandspermissions)
 *  [Default config.yml](https://github.com/LegameMc/EnchantGui-API/wiki/Default-config.yml)
-* [Level Editing](https://github.com/LegameMc/EnchantGui-API/wiki/Level-Editing#remove-a-level)
+* [Level Editing](https://github.com/LegameMc/EnchantGui-API/wiki/Level-Editing)
 
 
 ## API
