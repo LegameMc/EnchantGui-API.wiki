@@ -11,4 +11,4 @@
 * [JavaDocs](https://legamemc.github.io/EnchantGui-API/)
 * [Getting started](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Getting-started-with-API)
 * [Event](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Event)
-* [Make EnchantGui use your economy plugin](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Make-EnchantGui-use-your-economy-plugin)
+* [Adding custom economy (or item) as price into EnchantGui](https://github.com/LegameMc/EnchantGui-API/wiki/Adding-custom-economy-(or-item)-as-price-into-EnchantGui)
