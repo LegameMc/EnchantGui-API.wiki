@@ -1,4 +1,6 @@
-If you wish to use your own economy, here is the tutoral how to let EnchantGui use your custom economy
+This is a tutorial of how to add custom economy or items as enchanting price into EnchantGui
+
+If you have not imported EnchantGui's API into your project yet, check [this](https://github.com/LegameMc/EnchantGui-API/wiki/Getting-started-with-API) out
 
 ## Tutorial
 
