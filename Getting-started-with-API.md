@@ -1,29 +1,43 @@
 ## Introduction
 This API is still in its early stages, please create an issue at [here](https://github.com/LegameMc/EnchantGui-Wiki/issues) if you have any suggestions or find any problems.
 
-## Importing
-You can use either jar or maven to import into your project.
-
-For jar download from [here](https://github.com/LegameMc/EnchantGui-API/releases/tag/1.0)
-
-For maven
+## Import the API
 
 [![](https://jitpack.io/v/LegameMc/EnchantGui-API.svg)](https://jitpack.io/#LegameMc/EnchantGui-API)
-```xml
-	<repositories>
-		<repository>
-		    <id>jitpack.io</id>
-		    <url>https://jitpack.io</url>
-		</repository>
-	</repositories>
 
-	<dependency>
-	    <groupId>com.github.LegameMc</groupId>
-	    <artifactId>EnchantGui-API</artifactId>
-	    <version>VERSION</version>
-	</dependency>
+Import with jar: [EnchantGui-API.jar](https://github.com/LegameMc/EnchantGui-API/releases/tag/1.0)
+
+<br>
+
+Import with Maven:
+
+Replace `{VERSION}` with the number of the latest version
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.github.LegameMc</groupId>
+    <artifactId>EnchantGui-API</artifactId>
+    <version>{VERSION}</version>
+</dependency>
 ```
 
+Import with Gradle:
+
+Replace `{VERSION}` with the number of the latest version
+```gradle
+repositories {
+    maven { url 'https://jitpack.io' }
+}
+dependencies {
+    implementation 'com.github.LegameMc:EnchantGui-API:{VERSION}'
+}
+```
 
 ## Getting API instance
 
@@ -48,10 +62,10 @@ public class MyPlugin extends JavaPlugin {
 }
 ```
 
-## plugin.yml
+## Edit plugin.yml
 Don't forget to add `EnchantGui` into your `softdepend` or `depend` in your plugin.yml!
 
-Example
+Example:
 ```yml
 name: MyPlugin
 main: com.gmail.legamemc.myplugin.MyPlugin
