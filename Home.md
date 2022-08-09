@@ -4,6 +4,7 @@
 * [API](https://github.com/LegameMc/EnchantGui-Wiki/wiki/Getting-started-with-API)
 * [Default config.yml](https://github.com/LegameMc/EnchantGui-API/wiki/Default-config.yml)
 * [Custom Model Data](https://github.com/LegameMc/EnchantGui-API/wiki/Custom-Item-Model-Data)
+* [Level Editing](https://github.com/LegameMc/EnchantGui-API/wiki/Level-Editing)
 
 ### What is EnchantGui?
 
