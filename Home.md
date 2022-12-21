@@ -21,6 +21,8 @@ Supported Version:
 - [x] 1.15.x
 - [x] 1.16.x
 - [x] 1.17.x
+- [x] 1.18.x
+- [x] 1.19.x
 
 ## What is multiply
 
