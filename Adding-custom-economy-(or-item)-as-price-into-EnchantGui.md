@@ -1,10 +1,10 @@
-This is a tutorial of how to add custom economy or items as enchanting price into EnchantGui
+This is a tutorial of how to add custom currency or items as enchanting price into EnchantGui. This requires basic knowledge of how to create a Minecraft plugin.
 
 If you have not imported EnchantGui's API into your project yet, check [this](https://github.com/LegameMc/EnchantGui-API/wiki/Getting-started-with-API) out
 
 ## Tutorial
 
-First, create a class. I will use `IronEconomy` for this tutorial, you can use any name you like. After that, implement `IEconomy` in the class you have just created.
+Create a class and implements `IEconomy` interface class. 
 
 ```java
 
@@ -41,26 +41,21 @@ public class IronEconomy implements IEconomy {
 }
 ```
 
-After implementing `IEconomy`, you should see some method are created.
+`getPlugin()` - returns your plugin's main class
 
-`getPlugin()` returns the your plugin's main class
+`getIdentity()` - used by the EnchantGui plugin to recognize the currency type while reading enchantment's file. Will explain later
 
-`getIdentity()` This will be used for plugin to recognize the economy type while reading enchantment's file. Will explain later
+`getName()` - Used to replace the placeholder `{NAME}` in `Not-Enough-Custom-Economy` message in config.yml.
 
-`getName()` Used to replace the placeholder `{NAME}` in `Not-Enough-Custom-Economy` message in config.yml.
+`getBalance(Player)` - the balance that player have.
 
-`getBalance(Player)` is the method that will return the balance that player have.
-
-`withdraw(Player, double)` is the method that withdraw player's money.
-
+`withdraw(Player, double)` - withdraw player's balance.
 
 
 
 ## Setting up class
 
-For my `IronEconomy`, I want the plugin to charge iron ingot from players when they enchant their item
-
-This is the class I have done
+In this example, it will charge iron ingot for enchanting an item. The code implementation is shown below
 ```java
 import com.gmail.legamemc.enchantgui.EnchantGui;
 import com.gmail.legamemc.enchantgui.api.economy.IEconomy;
@@ -137,7 +132,7 @@ public class IronEconomy implements IEconomy {
 
 ## Registering Economy
 
-Go back to the main class and register the economy class we have just created
+Go back to your main class and register the class
 
 ```java
 
