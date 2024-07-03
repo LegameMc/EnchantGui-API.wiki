@@ -23,6 +23,8 @@ Supported Version:
 - [x] 1.17.x
 - [x] 1.18.x
 - [x] 1.19.x
+- [x] 1.20.x
+- [x] 1.21.x
 
 ## What is multiply
 
@@ -60,22 +62,13 @@ If `multiply` is enabled, the more enchantments the higher cost
 
 ## How to import other plugin's enchantments
 
-This feature is for above `EnchantGui 3.0.0`
-Now the plugin can support other plugin's enchantment, BUT make sure those custom enchantment plugin are not using `lore` to make their enchantment. Make sure those enchantment plugin has a class that register their enchantment into the server. My plugin couldn't import those enchantment which are not getting registered into the server
+Custom enchantments from other plugins can be detected and loaded by EnchantGui as long as they are registered on the server (not using lore). You will see more files are generated in the `enchantments` folder when it detects custom enchantment plugins.
 
-It's very easy to import other plugin's enchantments.
-1. Download custom enchantment plugin into your server
-2. restart your server
-3. Done
+List of known compatible custom enchantment plugins:
+- [ExcellentEnchants](https://www.spigotmc.org/resources/excellentenchants.61693/)
+- [EcoEnchants](https://www.spigotmc.org/resources/ecoenchants.79573/)
 
-After doing these 3 step, you can see some new file inside the `enchantment` folder, feel free to edit them. 
 
-List of custom enchantment plugins that register their enchantments into the server.
-- [GoldenEnchant](https://www.spigotmc.org/resources/goldenenchants-1-13-1-14.61693/) [1.14+]
-- [EnchantmentSolutions](https://www.spigotmc.org/resources/enchantment-solution.59556/) [1.13+]
-- [EcoEnchants](https://www.spigotmc.org/resources/ecoenchants.79573/) [1.15+] [Premium]
-
-**contact me if you find other enchantment plugin that does register their enchantment into the server!**
 
 ## Commands/Permissions
 
@@ -89,5 +82,5 @@ List of custom enchantment plugins that register their enchantments into the ser
 | /enchant [player] | enchantgui.command.enchant.others | Open enchant gui for a player |
 | - | enchantgui.enchant | Open enchant gui on enchant table|
 | - | enchantgui.enchanttable | Place an enchant table that can open enchant gui |
-| - | enchantgui.enchantment.[enchantmentname] | have permission to enchant X enchantment
-| - | enchantgui.enchantment.[enchantmentname].[level] | have permission to enchant X level of Y enchantment 
+| - | enchantgui.enchantment.[enchantment] | have permission to enchant X enchantment
+| - | enchantgui.enchantment.[enchantment].[level] | have permission to enchant X level of Y enchantment 
