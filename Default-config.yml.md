@@ -1,10 +1,15 @@
 ```yml
-config-version: 2.3
+config-version: 2.8
 
 # If the plugin is not up-to-date, you will get a notification when you join the server.
 check-update: true
 
 prefix: '&a[&bEnchantGui&a] '
+
+# LEFT: Open the gui by left clicking the enchanting table, hold shift and left click to break the block
+# RIGHT: Open the gui by right clicking the enchanting table
+# BOTH: Open the gui by left/right clicking the enchanting table, hold shift and left click the break the block
+OpenAction: 'RIGHT'
 
 #Player are only allowed to open the "EnchantGui" only if the enchanting table was placed by an admin.
 Only-Admin-EnchantTable: true
@@ -31,9 +36,39 @@ ShowCustomEnchantmentNameOnLore: true
 # Award enchanting advancement to player after they enchant their tools
 AwardAdvancement: false
 
+# Hide the enchantment from the GUI if the player has no permission
+HideEnchantmentIfNoPermission: true
+
+# Allow player to enchant book
+AllowToEnchantBook: false
+
+# Disable an economy for all the enchantments
+disabled-economy:
+  - none
+  #- money
+  #- level
+  #- exp
+  #- lapis
+
 stacked-item:
   allow: false
   price-multiply: false
+
+# Limit the amount of enchantment can be enchanted into a type of item
+# set -1 for unlimited enchantment amount
+#
+# Format for overriding the enchantment limit: [Material].[number]
+enchantment-limit:
+  default-limit: 3
+  override:
+    - 'DIAMOND_PICKAXE.5'
+    - 'DIAMOND_SWORD.5'
+    - 'DIAMOND_AXE.5'
+    - 'DIAMOND_HELMET.5'
+    - 'DIAMOND_CHESTPLATE.5'
+    - 'DIAMOND_LEGGINGS.5'
+    - 'DIAMOND_BOOTS.5'
+
 
 sounds:
   open_gui:
@@ -58,9 +93,15 @@ alias-commands:
   commands:
     - upgrade
 
+generation_setting:
+  # Automatically add the conflict enchantment to "ignore-conflict" section when generating the file
+  # E.g. Smite cannot be enchanted onto a sword once it has Sharpness. When this is set to true, the plugin will generate the file (if it does not exist)
+  #      and add Smite to the 'ignore-conflict' section automatically, allowing the player to enchant Smite onto a sword regardless of whether it has Sharpness.
+  ignore_enchantment_conflict: true
+
 Message:
   No-Available-Item: '&cYou don''t have any item can be enchanted.'
-  Successful-Enchant-Item: '&aYou have sucessfully enchanted &6{ENCHANTMENT} &einto your {ITEM}'
+  Successful-Enchant-Item: '&6You have sucessfully enchanted &f{ENCHANTMENT} &6into your {ITEM}'
   Not-Enough-Money: '&cYou don''t have enough money to enchant!'
   Not-Enough-Level: '&cYou don''t have enough level to enchant!'
   Not-Enough-Custom-Economy: '&cYou don''t have enough {NAME} to enchant!'
