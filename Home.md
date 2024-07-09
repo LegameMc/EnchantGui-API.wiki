@@ -27,6 +27,8 @@ Supported Version:
 - [x] 1.21.x
 
 ## What is multiply
+(Can't think of a good name for this)
+
 Multiple is an option that increases the cost based on the enchantment the player has on their tools. An example of `Flame` enchantment with multiply enabled:
 ```yaml
 Enchantment: ARROW_FIRE
