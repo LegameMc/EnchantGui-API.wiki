@@ -27,8 +27,7 @@ Supported Version:
 - [x] 1.21.x
 
 ## What is multiply
-
-As you can see there's a option `multiply` in the enchantment's config. Example config:
+Multiple is an option that increases the cost based on the enchantment the player has on their tools. An example of `Flame` enchantment with multiply enabled:
 ```yaml
 Enchantment: ARROW_FIRE
 name: Flame
@@ -48,17 +47,28 @@ levels:
     level: 3
     lapis: 10
 ```
-If a player has a bow with `Flame I`, and they want to enchant a new enchantment `Punch I` into their bow.
-Normally `Punch I` will cost $1000, 3 levels and 10 lapis. But you have multiply enabled in your Flame enchantment's settings.
-The cost for enchanting `Punch I` will be changed to:
->>>
-Money: ($1000.0 * 0.5) + $1000 = $1500
+Imagine a player has a bow with `Flame I` and wants to enchant a new enchantment `Punch I`, which is configured with the following cost:
+```yml
+# Punch Enchantment
+levels:
+  '1':
+    money: 2000.0
+    level: 5
+    lapis: 2
+```
+Instead of `$1000 + 3 levels + 10 lapis` to enchant the `Punch I` onto the bow that has `Flame I`, the cost will be adjusted to
 
-Level: (3 * 2.0) + 3 = 9 levels
+```
+Money: ($1000.0 * 0.5) + $2000 = $2500
 
-Lapis: (10 * 1.0) + 10 = 20 lapis
->>>
-If `multiply` is enabled, the more enchantments the higher cost
+Level: (3 * 2.0) + 5 = 11 levels
+
+Lapis: (10 * 1.0) + 2 = 12 lapis
+```
+
+The values `($1000.0 * 0.5)`, `(3 * 2.0)`, and `(10 * 1.0)` are taken from the `Flame I` enchantment cost, multiplied by the settings you set in the `multiply` section.
+
+To sum up, when `multiply` is enabled, the cost of enchanting new enchantment will be higher.
 
 ## How to import other plugin's enchantments
 
